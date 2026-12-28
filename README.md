@@ -198,28 +198,32 @@ By combining predefined error detection with AI-powered explanations, FirstFix m
 FirstFix uses a local AI model through Ollama
 to explain unfamiliar Git errors and other text inputs.
 
-### Screenshots
+Screenshots
 
-![AI-generated explanation](bonus-screenshots/Screenshot 2026-12-28 141928.png)
-### Screenshots
+AI Test 1 – Unknown Git Error
 
-**AI Test 1 – Unknown Git Error**
-![AI Test 1](bonus-screenshots/ai-test-1.png)
+"AI Test 1" (ai-test-01.png)
 
-**AI Test 2 – Unknown Git Error**
-![AI Test 2](bonus-screenshots/ai-test-01.png)
+AI Test 2 – Unknown Git Error
 
-**Empty Input Validation**
-![Empty Input](bonus-screenshots/empty-input.png)
+"AI Test 2" (ai-test-1.png)
 
-**Git Error AI Explanation**
-![Git Error](bonus-screenshots/git-error-1.png)
+Empty Input Validation
 
-**Git Error Result**
-![Git Error Result](bonus-screenshots/git-error-01.png)
+"Empty Input" (empty-input.png)
 
-**Unknown Error Explanation**
-![Unknown Error](bonus-screenshots/unknown-error-01.png)
+Git Error AI Explanation
 
-**Unknown Error Result**
-![Unknown Error Result](bonus-screenshots/unknown-error-1.png)
+"Git Error" (git-error-01.png)
+
+Git Error Result
+
+"Git Error Result" (git-error-1.png)
+
+Unknown Error Explanation
+
+"Unknown Error" (unknown-error-01.png)
+
+Unknown Error Result
+
+"Unknown Error Result" (unknown-error-1.png)
